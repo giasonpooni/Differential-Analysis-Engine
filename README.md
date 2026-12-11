@@ -1,4 +1,4 @@
-# Sensitivity
+# Differential Analysis Engine
 
 **Measure how input changes affect model outputs, derivatives and propagated uncertainty.**
 
